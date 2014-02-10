@@ -3,6 +3,7 @@ When you start using conpot, you may run into different problems concerning your
 ### Error messages during startup:
 
 > "TypeError: registerRecvCbFun() takes exactly 2 arguments (3 given)"
+
 Please upgrade to PySNMP >= 4.2.5, since the default behaviour of PySNMP changed with this release.
 
 
