@@ -1,4 +1,4 @@
-When you start using conpot, you may run into different problems concerning your system configuration of third party libaries. This page tries to tackle them by listing error messages along with the most probable reason.
+When you start using conpot, you may run into different problems concerning your system configuration of third party libraries. This page tries to tackle them by listing error messages along with the most probable reason.
 
 ### Error messages during startup:
 
