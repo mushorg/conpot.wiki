@@ -1,8 +1,8 @@
-**Student:** Abhinav Saxena (@xandfury)
+**Student:** Abhinav Saxena ([@xandfury](https://github.com/xandfury)
 
 **Org:** The Honeynet Project
 
-**Menthor:** Daniel Haslinger (@creolis)
+**Menthor:** Daniel Haslinger ([@creolis](https://github.com/xandfury))
 
 
 ### What work was done?
@@ -15,15 +15,15 @@
 * Bug fixes in auxiliary Docker files (issue: #378, code: #380 and  #392)
 * Refactoring of an existing telnet library to be compatible to the Conpot codebase (issue #285, code: mushorg/telnetsrvlib)
 * Wrote an internal interface implementation that introduces a decorator, allowing protocol servers to interact more deeply with each other.  (issue #259, code #375)
-* Helping users with issues and pull request reviews: [Here](https://github.com/mushorg/conpot/search?q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&unscoped_q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&type=Issues)
+* Helping users with issues and pull request reviews: [link](https://github.com/mushorg/conpot/search?q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&unscoped_q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&type=Issues)
 
 ### What’s left to do?
 Although I completed every task I was assigned, below mentioned tasks are best suited as a follow-up for my work done:
-Telnet server implementation: now that we have a Conpot compatible telnet library, we need to write a suitable handler and associated templates
-Central authentication system: There can be common central authentication mechanism that can bring more consistency. (issue #389, code: auth.py)
-Serial server implementation: I had already written the python 3 compatible code for this feature, I didn’t write any tests for it. (issue #22, code #356)
-Generic database support for logging (issue #60)
-Support for type hints (issue #393)
+- Telnet server implementation: now that we have a Conpot compatible telnet library, we need to write a suitable handler and associated templates
+- Central authentication system: There can be common central authentication mechanism that can bring more consistency. (issue #389, code: auth.py)
+- Serial server implementation: I had already written the python 3 compatible code for this feature, I didn’t write any tests for it. (issue #22, code #356)
+- Generic database support for logging (issue #60)
+- Support for type hints (issue #393)
 
 ### Highlights and challenges
 **Migrating Conpot from python 2.7 to python 3.5:** Before working on Conpot I had never migrated a project from python 2.7 and python 3.5. It took me some time to understand the key differences between the two that affect code. This is where I also learned about the importance of having a good coverage and keep a robust test suite.
@@ -37,23 +37,22 @@ Support for type hints (issue #393)
 **FTP server implementation:** Implementing a stable FTP server was the most challenging task I had throughout the summer. I had to learn about threading events and synchronization queues and event-driven programming. 
 
 **Misc:** Other highlights/challenges that I faced can be summarized as - 
-Collaborating with team for the release Conpot versions 0.5.2 and 0.6.0
-Allowing Conpot to run with non sudo privileges. 
-Bug hunting and challenges while fixing IMPI/BACnet server implementation.
-Understanding tox and migrating test suite from unit test to faster and more verbose pytest.
-Reversing engineering packets using wireshark from available pacps and then reconstructing them.
+- Collaborating with team for the release Conpot versions 0.5.2 and 0.6.0
+- Allowing Conpot to run with non sudo privileges. 
+- Bug hunting and challenges while fixing IMPI/BACnet server implementation.
+- Understanding tox and migrating test suite from unit test to faster and more verbose pytest.
+- Reversing engineering packets using wireshark from available pacps and then reconstructing them.
 
 ### Learnings
-I acquired several skills during the internship including: 
-Much more comfortable at reading, writing and debugging valid python code.
-Learned important differences between python2 and python3. Improved proficiency in the migration process.
-Delivering an end product - starting from support documents (such as RFCs to implementing it and then support it with a good test suite.)
-
-Got acquainted with Test Driven Development (TDD) and how it’s useful in pragmatic programming.
-Improved my skills with asynchronous concurrent socket programming using gevent.
-Learned about implementing file systems and the important factors that go with it.
-Deepened my knowledge about industrial protocols and standards. Also learned about the tools used to test them.
-Learned about importance of communication while working in a team. 
+- I acquired several skills during the internship including: 
+- Much more comfortable at reading, writing and debugging valid python code.
+- Learned important differences between python2 and python3. Improved proficiency in the migration process.
+- Delivering an end product - starting from support documents (such as RFCs to implementing it and then support it with a good test suite.)
+- Got acquainted with Test Driven Development (TDD) and how it’s useful in pragmatic programming.
+- Improved my skills with asynchronous concurrent socket programming using gevent.
+- Learned about implementing file systems and the important factors that go with it.
+- Deepened my knowledge about industrial protocols and standards. Also learned about the tools used to test them.
+- Learned about importance of communication while working in a team. 
 
 ## Conclusion
 
