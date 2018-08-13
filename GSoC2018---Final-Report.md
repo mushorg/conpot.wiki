@@ -1,4 +1,4 @@
-**Student:** Abhinav Saxena ([@xandfury](https://github.com/xandfury)
+**Student:** Abhinav Saxena ([@xandfury](https://github.com/xandfury))
 
 **Org:** The Honeynet Project
 
@@ -7,24 +7,26 @@
 
 ### What work was done?
 **The following features were implemented:**
-* Migration of the codebase from Python 2.7 to Python 3.5 (issue [#358](https://github.com/mushorg/conpot/issues/358), code: #374)
-* Implementation of FTP (RFC 959) and TFTP (RFC 1350) protocol stacks based on gevent (issue #352, code: ftp and tftp)
-* Implementation of an abstract filesystem that proxies and wraps an actual file system by providing os.* wrappers (code: #375 and #382)
-* Wrote 123 unit tests and refactored all existing 44 unit tests, increasing coverage from 44% to 72% at the time of this writing  (code: #374, #375 and #382)
-* Bug fixes and refactoring of the existing BACnet and IPMI protocol stacks (issue #341, code #382)
-* Bug fixes in auxiliary Docker files (issue: #378, code: #380 and  #392)
-* Refactoring of an existing telnet library to be compatible to the Conpot codebase (issue #285, code: mushorg/telnetsrvlib)
-* Wrote an internal interface implementation that introduces a decorator, allowing protocol servers to interact more deeply with each other.  (issue #259, code #375)
-* Helping users with issues and pull request reviews: [link](https://github.com/mushorg/conpot/search?q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&unscoped_q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&type=Issues)
+- Migration of the codebase from Python 2.7 to Python 3.5 (issue [#358](https://github.com/mushorg/conpot/issues/358), code: [#374](https://github.com/mushorg/conpot/pull/374)) 
+- Implementation of FTP (RFC 959) and TFTP (RFC 1350) protocol stacks based on gevent (issue [#352](https://github.com/mushorg/conpot/issues/352), code: [ftp](https://github.com/mushorg/conpot/tree/master/conpot/protocols/ftp) and [tftp](https://github.com/mushorg/conpot/tree/master/conpot/protocols/tftp)) 
+- Implementation of an abstract filesystem that proxies and wraps an actual file system by providing os.* wrappers (code: [#375](https://github.com/mushorg/conpot/pull/375) and [#382](https://github.com/mushorg/conpot/pull/382)) 
+- Wrote 123 unit tests and refactored all existing 44 unit tests, increasing coverage from 44% to 72% at the time of this writing  (code: [#374](https://github.com/mushorg/conpot/pull/374), [#375](https://github.com/mushorg/conpot/pull/375) and [#382](https://github.com/mushorg/conpot/pull/382)) 
+- Bug fixes and refactoring of the existing BACnet and IPMI protocol stacks (issue [#341](https://github.com/mushorg/conpot/issues/341), code [#382](https://github.com/mushorg/conpot/pull/382)) 
+- Bug fixes in auxiliary Docker files (issue: [#378](https://github.com/mushorg/conpot/issues/378), code: [#380](https://github.com/mushorg/conpot/pull/380) and  [#392](https://github.com/mushorg/conpot/pull/392)) 
+- Refactoring of an existing telnet library to be compatible to the Conpot codebase (issue [#285](https://github.com/mushorg/conpot/issues/285), code: [mushorg/telnetsrvlib](https://github.com/mushorg/telnetsrvlib/pull/1)) 
+- Wrote an internal interface implementation that introduces a decorator, allowing protocol servers to interact more deeply with each other.  (issue [#259](https://github.com/mushorg/conpot/issues/250), code [#375](https://github.com/mushorg/conpot/pull/375)) 
+- Helping users with issues and pull request reviews: [link](https://github.com/mushorg/conpot/search?q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&unscoped_q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&type=Issues) 
+  
 
 ### What’s left to do?
-Although I completed every task I was assigned, below mentioned tasks are best suited as a follow-up for my work done:
-- Telnet server implementation: now that we have a Conpot compatible telnet library, we need to write a suitable handler and associated templates
-- Central authentication system: There can be common central authentication mechanism that can bring more consistency. (issue #389, code: auth.py)
-- Serial server implementation: I had already written the python 3 compatible code for this feature, I didn’t write any tests for it. (issue #22, code #356)
-- Generic database support for logging (issue #60)
-- Support for type hints (issue #393)
 
+Although I completed every task I was assigned, below mentioned tasks are best suited as a follow-up for my work done:
+
+- Telnet server implementation: now that we have a Conpot compatible telnet library, we need to write a suitable handler and associated templates 
+- Central authentication system: There can be common central authentication mechanism that can bring more consistency. (issue [#389](https://github.com/mushorg/conpot/issues/389), code: [auth.py](https://github.com/xandfury/conpot/blob/auth/conpot/core/auth.py)) 
+- Serial server implementation: I had already written the python 3 compatible code for this feature, I didn’t write any tests for it. (issue [#22](https://github.com/mushorg/conpot/issues/22), code [#356](https://github.com/mushorg/conpot/pull/356)) 
+- Generic database support for logging (issue [#60](https://github.com/mushorg/conpot/issues/60)) 
+- Support for type hints (issue [#393](https://github.com/mushorg/conpot/issues/393))
 ### Highlights and challenges
 **Migrating Conpot from python 2.7 to python 3.5:** Before working on Conpot I had never migrated a project from python 2.7 and python 3.5. It took me some time to understand the key differences between the two that affect code. This is where I also learned about the importance of having a good coverage and keep a robust test suite.
 
