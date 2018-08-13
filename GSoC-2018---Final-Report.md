@@ -17,6 +17,7 @@
 - Wrote an internal interface implementation that introduces a decorator, allowing protocol servers to interact more deeply with each other.  (issue [#259](https://github.com/mushorg/conpot/issues/250), code [#375](https://github.com/mushorg/conpot/pull/375)) 
 - Helping users with issues and pull request reviews: [link](https://github.com/mushorg/conpot/search?q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&unscoped_q=%40xandfury+is%3Aissue+updated%3A2018-05-14..2018-08-14&type=Issues) 
   
+**_All commits can be seen [`here`](https://github.com/mushorg/conpot/search?q=author%3Axandfury+committer-date%3A2018-05-14..2018-08-14&unscoped_q=author%3Axandfury+committer-date%3A2018-05-14..2018-08-14&type=Commits) and [`here`](https://github.com/mushorg/telnetsrvlib/commits/master?author=xandfury)._**
 
 ### What’s left to do?
 
