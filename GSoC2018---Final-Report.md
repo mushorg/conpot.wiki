@@ -1,12 +1,13 @@
 **Student:** Abhinav Saxena (@xandfury)
+
 **Org:** The Honeynet Project
+
 **Menthor:** Daniel Haslinger (@creolis)
 
-# GSoC 2018 - Final Report
 
 ### What work was done?
 **The following features were implemented:**
-* Migration of the codebase from Python 2.7 to Python 3.5 (issue #358, code: #374)
+* Migration of the codebase from Python 2.7 to Python 3.5 (issue [#358](https://github.com/mushorg/conpot/issues/358), code: #374)
 * Implementation of FTP (RFC 959) and TFTP (RFC 1350) protocol stacks based on gevent (issue #352, code: ftp and tftp)
 * Implementation of an abstract filesystem that proxies and wraps an actual file system by providing os.* wrappers (code: #375 and #382)
 * Wrote 123 unit tests and refactored all existing 44 unit tests, increasing coverage from 44% to 72% at the time of this writing  (code: #374, #375 and #382)
