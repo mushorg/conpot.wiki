@@ -1,3 +1,3 @@
 **Google Summer of Code**
-* Getting started
-* GSoC 2018 Final Report
+* [Getting started](https://github.com/mushorg/conpot/wiki/GSoC:-Getting-started-with-Conpot!)
+* [GSoC 2018 Final Report](https://github.com/mushorg/conpot/wiki/GSoC2018---Final-Report)
