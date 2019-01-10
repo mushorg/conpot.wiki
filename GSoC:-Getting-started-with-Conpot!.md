@@ -27,10 +27,11 @@ This year, there are 137 accepted GSoC organizations, each of them with multiple
 Again, a good way to show that you're a good candidate is to fix a bug, propose or implement a feature, add something that was unclear to you to the docs, etc.
 ### Get in touch!
 
-We hang out on IRC (#gsoc-honeynet and #conpot on Freenode), then there is the mailing list and of course you can just comment here. Try to ask us good questions! :smiley:
+We hang out on [![Honeynet Slack](https://img.shields.io/badge/slack-chat-yellow.svg)](https://gsoc-slack.honeynet.org/) at #conpot. A good idea might be to get in touch with us and say Hi :slightly_smiling_face: You can get additionally ask questions and get feedback from past GSoC mentors. Try to ask us good questions! :wink:
+
 ### Good starting points for a contribution
 
 Contributing to Conpot directly is an optional part of your proposal. If you can convince us by other means that you'd be a strong student (e.g. strong past experience with other open source projects), that's good, too.
-- Fix bugs or add features. Make sure to filter the issue list by "uncomplicated", which includes suitable tasks.
+- Fix bugs or add features. Make sure to filter the issue list by "uncomplicated" or "good first issue", which includes suitable tasks.
 - Add some docstrings to the code! Read a bit through Conpots code base, take a somewhat complex undocumented class/function, find out what it does and add a quick doc string explaining what it is.
 - Improve the docs. If you're proficient in English, feel free to make our docs better! If you're not a native speaker, try to focus on the other tasks though. :smiley:
